@@ -1,0 +1,5 @@
+{
+  "name": "‘Minecraft’",
+  "description": "A 3D Minecraft-inspired voxel game with an AI 'World Architect' powered by Gemini. Build, explore, and use AI to transform the landscape.",
+  "requestFramePermissions": []
+}
